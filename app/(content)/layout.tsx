@@ -1,6 +1,7 @@
 import Script from "next/script";
 import { Suspense } from "react";
 import { ContentHeader } from "@/components/sections/content-header";
+import { Copyright } from "@/components/sections/copyright";
 import { Sponsors } from "@/components/sections/sponsors";
 
 export default function ContentLayout({
@@ -31,6 +32,7 @@ export default function ContentLayout({
                 Dominik Koch
               </span>
             </p>
+            <Copyright />
           </div>
         </footer>
       </div>
