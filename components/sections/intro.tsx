@@ -16,14 +16,14 @@ function companyFavicon(url: string) {
 function CompanyLink({ href, name }: { href: string; name: string }) {
   return (
     <a
-      className="group inline-flex items-center gap-1 whitespace-nowrap align-middle"
+      className="group whitespace-nowrap"
       href={href}
       rel="noopener"
       target="_blank"
     >
       <Image
         alt=""
-        className="size-4 shrink-0"
+        className="mr-1 inline-block size-4 align-[-0.1875em]"
         height={16}
         src={companyFavicon(href)}
         unoptimized
