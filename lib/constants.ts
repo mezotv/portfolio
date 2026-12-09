@@ -7,3 +7,14 @@ export const CLAUDE_BASE_URL = "https://claude.ai/new";
 export const COPY_FEEDBACK_RESET_MS = 2000;
 
 export const WORDS_PER_MINUTE = 200;
+
+export const BIRTH_MOMENT = {
+  day: 17,
+  hour: 11,
+  minute: 12,
+  month: 0,
+  utcOffsetHours: 1,
+  year: 2005,
+} as const;
+
+export const AGE_DECIMALS = 11;
