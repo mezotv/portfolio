@@ -40,9 +40,19 @@ export function Intro() {
   return (
     <section className="flex flex-col gap-4">
       <div className="flex items-center justify-between">
-        <h2 className="font-gambarino font-medium text-2xl tracking-tight">
-          Hi, I'm Dominik Koch
-        </h2>
+        <div className="flex items-center gap-3">
+          <Image
+            alt="Dominik Koch"
+            className="size-12 rounded-full object-cover ring-1 ring-zinc-900/10 dark:ring-zinc-100/10"
+            height={48}
+            priority
+            src="/images/me.webp"
+            width={48}
+          />
+          <h2 className="text-balance font-gambarino font-medium text-2xl tracking-tight">
+            Hey, I'm Dominik Koch
+          </h2>
+        </div>
         <div className="flex items-center gap-4">
           <a
             aria-label="View source code on GitHub"
@@ -56,17 +66,16 @@ export function Intro() {
           <ModeToggle />
         </div>
       </div>
-      <p className="text-md">
+      <p className="text-pretty text-md">
         Software Engineer based in Germany,{" "}
         <span className="precise-age" id="age">
           {age}
         </span>{" "}
-        years old with a passion for open source. Currently working on{" "}
-        <CompanyLink href="https://www.usenotra.com/" name="Notra" /> and as a
-        DX Engineer at{" "}
+        years old with a passion for open source. Currently building{" "}
+        <CompanyLink href="https://www.usenotra.com/" name="Notra" /> and
+        working on <CompanyLink href="https://neon.com/" name="Neon" /> as a DX
+        Engineer at{" "}
         <CompanyLink href="https://www.databricks.com/" name="Databricks" />
-        {" working on "}
-        <CompanyLink href="https://neon.com/" name="Neon" />
         {"."}
       </p>
       <div className="flex flex-row gap-4">
