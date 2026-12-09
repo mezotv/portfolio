@@ -164,7 +164,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-zinc-50 text-foreground dark:bg-zinc-900;
   }
 }
 

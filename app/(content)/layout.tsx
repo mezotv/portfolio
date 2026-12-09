@@ -9,7 +9,7 @@ export default function ContentLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="relative min-h-screen w-full overflow-hidden bg-zinc-50 dark:bg-zinc-900">
+    <div className="relative min-h-screen w-full overflow-hidden">
       <main className="relative z-10 mx-auto mt-16 max-w-xl px-4 py-4 text-zinc-900 dark:text-zinc-100">
         <section className="flex flex-col gap-8">
           <ContentHeader />
