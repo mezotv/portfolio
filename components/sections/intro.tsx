@@ -5,8 +5,7 @@ import { GitHubIcon } from "@/components/icons/github-icon";
 import { LinkedInIcon } from "@/components/icons/linkedin-icon";
 import { TwitterIcon } from "@/components/icons/twitter-icon";
 import { ModeToggle } from "@/components/mode-toggle";
-
-const age = 21.311_538_647_36;
+import { PreciseAge } from "@/components/precise-age";
 
 function companyFavicon(url: string) {
   const { hostname } = new URL(url);
@@ -67,11 +66,8 @@ export function Intro() {
         </div>
       </div>
       <p className="text-pretty text-md">
-        Software Engineer based in Germany,{" "}
-        <span className="precise-age" id="age">
-          {age}
-        </span>{" "}
-        years old with a passion for open source. Currently building{" "}
+        Software Engineer based in Germany, <PreciseAge /> years old with a
+        passion for open source. Currently building{" "}
         <CompanyLink href="https://www.usenotra.com/" name="Notra" /> and
         working on <CompanyLink href="https://neon.com/" name="Neon" /> as a DX
         Engineer at{" "}
