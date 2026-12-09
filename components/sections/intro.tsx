@@ -48,7 +48,7 @@ export function Intro() {
             src="/images/me.webp"
             width={48}
           />
-          <h2 className="text-balance font-gambarino font-medium text-2xl tracking-tight">
+          <h2 className="text-balance font-medium text-2xl">
             Hey, I'm Dominik Koch
           </h2>
         </div>
