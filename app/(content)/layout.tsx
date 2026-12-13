@@ -2,17 +2,20 @@ import { Suspense } from "react";
 import { ContentHeader } from "@/components/sections/content-header";
 import { Copyright } from "@/components/sections/copyright";
 import { Sponsors } from "@/components/sections/sponsors";
+import { getWholeAge } from "@/lib/age";
 
-export default function ContentLayout({
+export default async function ContentLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const age = await getWholeAge();
+
   return (
     <div className="relative min-h-screen w-full overflow-hidden">
       <main className="relative z-10 mx-auto mt-16 max-w-xl px-4 py-4 text-zinc-900 dark:text-zinc-100">
         <section className="flex flex-col gap-8">
-          <ContentHeader />
+          <ContentHeader age={age} />
           {children}
         </section>
 

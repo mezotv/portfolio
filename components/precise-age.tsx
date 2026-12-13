@@ -24,16 +24,16 @@ const prePaintScript = `(function(){var n=Date.now();window.__AGE_NOW__=n;var e=
 const useIsomorphicLayoutEffect =
   typeof window === "undefined" ? useEffect : useLayoutEffect;
 
-function getInitialAge(): string {
+function getInitialAge(wholeAge: number): string {
   if (typeof window === "undefined") {
-    return "";
+    return String(wholeAge);
   }
   return formatAge(window.__AGE_NOW__ ?? Date.now());
 }
 
-export function PreciseAge() {
+export function PreciseAge({ wholeAge }: { wholeAge: number }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [initialAge] = useState(getInitialAge);
+  const [initialAge] = useState(() => getInitialAge(wholeAge));
 
   useIsomorphicLayoutEffect(() => {
     window.__AGE_NOW__ = undefined;
