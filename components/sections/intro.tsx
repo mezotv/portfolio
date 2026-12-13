@@ -35,7 +35,7 @@ function CompanyLink({ href, name }: { href: string; name: string }) {
   );
 }
 
-export function Intro() {
+export function Intro({ age }: { age: number }) {
   return (
     <section className="flex flex-col gap-4">
       <div className="flex items-center justify-between">
@@ -66,8 +66,8 @@ export function Intro() {
         </div>
       </div>
       <p className="text-pretty text-md">
-        Software Engineer based in Germany, <PreciseAge /> years old with a
-        passion for open source. Currently building{" "}
+        Software Engineer based in Germany, <PreciseAge wholeAge={age} /> years
+        old with a passion for open source. Currently building{" "}
         <CompanyLink href="https://www.usenotra.com/" name="Notra" /> and
         working on <CompanyLink href="https://neon.com/" name="Neon" /> as a DX
         Engineer at{" "}

@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { Intro } from "@/components/sections/intro";
 import { SectionTabs } from "@/components/sections/section-tabs";
 
-export function ContentHeader() {
+export function ContentHeader({ age }: { age: number }) {
   const pathname = usePathname();
 
   if (pathname.startsWith("/blog/")) {
@@ -23,7 +23,7 @@ export function ContentHeader() {
 
   return (
     <div className="flex flex-col gap-8">
-      <Intro />
+      <Intro age={age} />
       <SectionTabs />
     </div>
   );
