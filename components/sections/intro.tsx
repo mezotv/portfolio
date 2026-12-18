@@ -68,10 +68,7 @@ export function Intro({ age }: { age: number }) {
       <p className="text-pretty text-md">
         Software Engineer based in Germany, <PreciseAge wholeAge={age} /> years
         old with a passion for open source. Currently building{" "}
-        <CompanyLink href="https://www.usenotra.com/" name="Notra" /> and
-        working on <CompanyLink href="https://neon.com/" name="Neon" /> as a DX
-        Engineer at{" "}
-        <CompanyLink href="https://www.databricks.com/" name="Databricks" />
+        <CompanyLink href="https://www.usenotra.com/" name="Notra" />
         {"."}
       </p>
       <div className="flex flex-row gap-4">
