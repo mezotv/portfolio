@@ -37,7 +37,7 @@ export const experiences: ExperienceItem[] = [
     company: "Databricks (Neon)",
     companyUrl: "https://neon.com/",
     currentPosition: {
-      endDate: "present",
+      endDate: new Date("2026-12-18"),
       location: "Remote",
       role: "DX Engineer",
       startDate: new Date("2026-03-15"),
