@@ -157,34 +157,7 @@ export function About() {
         <p className="text-muted-foreground">
           Software Engineer focused on building SaaS products and developer
           tools. I enjoy security research, contributing to open source, and
-          organizing tech meetups. Notable contributions include a{" "}
-          <a
-            className="text-foreground underline underline-offset-4 hover:text-foreground/80"
-            href="https://github.com/Dokploy/dokploy/security/advisories/GHSA-h67g-mpq5-6ph5"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            critical security vulnerability in Dokploy
-          </a>{" "}
-          and PRs to{" "}
-          <a
-            className="text-foreground underline underline-offset-4 hover:text-foreground/80"
-            href="https://github.com/shadcn-ui/ui/pull/9044"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            shadcn/ui
-          </a>{" "}
-          and{" "}
-          <a
-            className="text-foreground underline underline-offset-4 hover:text-foreground/80"
-            href="https://github.com/47ng/nuqs/pull/1271"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            Nuqs
-          </a>
-          .
+          organizing tech meetups.
         </p>
       </div>
 
