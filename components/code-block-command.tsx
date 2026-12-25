@@ -7,6 +7,7 @@
  * ui.justinlevine.me
  */
 
+import { play } from "@anaarsonist/ruido";
 import { CheckIcon, CopyIcon } from "@phosphor-icons/react";
 import type { ComponentProps, ReactNode } from "react";
 import { useEffect, useMemo, useState } from "react";
@@ -128,6 +129,7 @@ export function CodeBlockCommand({
       return;
     }
     await navigator.clipboard.writeText(command);
+    play("success", { emphasis: "subtle" });
     setCopied(true);
     window.setTimeout(() => setCopied(false), 1500);
   }
@@ -172,6 +174,7 @@ export function CodeBlockCommand({
                   ? "border-foreground border-b-2 text-foreground"
                   : "text-muted-foreground hover:text-foreground"
               )}
+              data-ruido="select"
               key={manager}
               onClick={() => handleSelect(manager)}
               role="tab"

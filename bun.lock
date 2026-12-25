@@ -5,6 +5,7 @@
     "": {
       "name": "portfolio",
       "dependencies": {
+        "@anaarsonist/ruido": "^0.2.3",
         "@base-ui/react": "^1.8.0",
         "@databuddy/sdk": "^2.6.0",
         "@dualmark/converters": "^0.11.0",
@@ -54,6 +55,8 @@
   ],
   "packages": {
     "@alloc/quick-lru": ["@alloc/quick-lru@5.3.0", "", {}, "sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA=="],
+
+    "@anaarsonist/ruido": ["@anaarsonist/ruido@0.2.3", "", { "peerDependencies": { "react": ">=18", "vue": ">=3" }, "optionalPeers": ["react", "vue"] }, "sha512-UOJY6E8SyqQfvb6ZUadmXKvDbr/887Yb2fhQnZXUrouhbHCfJ1bzNrA8Hhtr9FLNmVS0ogL7zYjYAc11RLeg/w=="],
 
     "@babel/code-frame": ["@babel/code-frame@7.29.7", "", { "dependencies": { "@babel/helper-validator-identifier": "^7.29.7", "js-tokens": "^4.0.0", "picocolors": "^1.1.1" } }, "sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw=="],
 

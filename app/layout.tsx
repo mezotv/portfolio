@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { DM_Sans, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { DatabuddyAnalytics } from "@/components/databuddy";
+import { SoundEffects } from "@/components/sound-effects";
 import { ThemeProvider } from "@/components/theme-provider";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
@@ -47,6 +48,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <DatabuddyAnalytics />
+        <SoundEffects />
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

@@ -6,6 +6,7 @@ import { LinkedInIcon } from "@/components/icons/linkedin-icon";
 import { TwitterIcon } from "@/components/icons/twitter-icon";
 import { ModeToggle } from "@/components/mode-toggle";
 import { PreciseAge } from "@/components/precise-age";
+import { SoundToggle } from "@/components/sound-toggle";
 
 function companyFavicon(url: string) {
   const { hostname } = new URL(url);
@@ -62,6 +63,7 @@ export function Intro({ age }: { age: number }) {
           >
             <GitHubIcon className="h-5 w-5 text-zinc-600 transition-colors group-hover:text-zinc-900 dark:text-zinc-400 dark:group-hover:text-zinc-100" />
           </a>
+          <SoundToggle />
           <ModeToggle />
         </div>
       </div>

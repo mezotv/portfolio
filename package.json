@@ -10,6 +10,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@anaarsonist/ruido": "^0.2.3",
     "@base-ui/react": "^1.8.0",
     "@databuddy/sdk": "^2.6.0",
     "@dualmark/converters": "^0.11.0",

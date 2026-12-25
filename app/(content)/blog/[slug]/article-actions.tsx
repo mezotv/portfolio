@@ -1,5 +1,6 @@
 "use client";
 
+import { play } from "@anaarsonist/ruido";
 import {
   CaretDownIcon,
   CopyIcon,
@@ -27,6 +28,7 @@ export function ArticleActions({ markdown, markdownUrl }: ArticleActionsProps) {
   const copyArticle = async () => {
     try {
       await navigator.clipboard.writeText(markdown);
+      play("success", { emphasis: "subtle" });
       setCopied(true);
       setTimeout(() => setCopied(false), COPY_FEEDBACK_RESET_MS);
     } catch {
@@ -50,6 +52,7 @@ export function ArticleActions({ markdown, markdownUrl }: ArticleActionsProps) {
         <DropdownMenuTrigger
           aria-label="More article actions"
           className="flex cursor-pointer items-center rounded-sm outline-none transition-colors hover:text-foreground focus-visible:text-foreground"
+          data-ruido="open"
         >
           <CaretDownIcon className="size-4" />
         </DropdownMenuTrigger>

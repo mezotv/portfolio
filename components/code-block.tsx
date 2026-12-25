@@ -1,5 +1,6 @@
 "use client";
 
+import { play } from "@anaarsonist/ruido";
 import { CheckIcon, CopyIcon } from "@phosphor-icons/react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -15,6 +16,7 @@ export function CodeBlock({ code, html, className }: CodeBlockProps) {
 
   async function handleCopy() {
     await navigator.clipboard.writeText(code);
+    play("success", { emphasis: "subtle" });
     setCopied(true);
     window.setTimeout(() => setCopied(false), 1500);
   }

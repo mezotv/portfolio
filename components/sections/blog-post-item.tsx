@@ -64,7 +64,12 @@ export function BlogPostItem({ post }: BlogPostItemProps) {
   }
 
   return (
-    <Link href={`/blog/${post.slug}`} prefetch>
+    <Link
+      data-ruido="tap"
+      data-ruido-emphasis="subtle"
+      href={`/blog/${post.slug}`}
+      prefetch
+    >
       {content}
     </Link>
   );

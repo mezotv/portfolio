@@ -3,6 +3,7 @@ import { ContentHeader } from "@/components/sections/content-header";
 import { Copyright } from "@/components/sections/copyright";
 import { Sponsors } from "@/components/sections/sponsors";
 import { getWholeAge } from "@/lib/age";
+import { RUIDO_AUTHOR_URL, RUIDO_URL } from "@/lib/constants";
 
 export default async function ContentLayout({
   children,
@@ -35,6 +36,26 @@ export default async function ContentLayout({
           </p>
           <Copyright />
         </div>
+        <p className="mx-auto max-w-xl px-4 pb-4 text-center text-muted-foreground text-xs sm:text-left">
+          Interface sounds by{" "}
+          <a
+            className="underline underline-offset-4 transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
+            href={RUIDO_URL}
+            rel="noopener"
+            target="_blank"
+          >
+            ruido
+          </a>
+          , made by{" "}
+          <a
+            className="underline underline-offset-4 transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
+            href={RUIDO_AUTHOR_URL}
+            rel="noopener"
+            target="_blank"
+          >
+            Ana
+          </a>
+        </p>
       </footer>
     </div>
   );

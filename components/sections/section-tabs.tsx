@@ -26,6 +26,7 @@ export function SectionTabs() {
       <TabsList>
         {tabs.map((tab) => (
           <TabsTrigger
+            data-ruido="select"
             key={tab.value}
             nativeButton={false}
             render={<Link href={tab.href} />}

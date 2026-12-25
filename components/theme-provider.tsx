@@ -1,5 +1,6 @@
 "use client";
 
+import { play } from "@anaarsonist/ruido";
 import { HotkeysProvider, useHotkey } from "@tanstack/react-hotkeys";
 import { ThemeProvider as NextThemesProvider, useTheme } from "next-themes";
 
@@ -9,6 +10,7 @@ function ThemeHotkey() {
   useHotkey(
     "M",
     () => {
+      play("toggle");
       setTheme(resolvedTheme === "dark" ? "light" : "dark");
     },
     { requireReset: true }

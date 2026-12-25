@@ -21,6 +21,7 @@ function SectionHeader({
       <h2 className="font-bold text-xl">{title}</h2>
       <Link
         className="text-muted-foreground text-sm transition-colors hover:text-foreground"
+        data-ruido="select"
         href={href}
       >
         {linkText} &rarr;

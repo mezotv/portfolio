@@ -4,6 +4,7 @@ import { RootProvider } from "fumadocs-ui/provider/next";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { baseOptions } from "@/app/layout.config";
+import { SoundToggle } from "@/components/sound-toggle";
 import { source } from "@/lib/source";
 
 export default function DocsRootLayout({ children }: { children: ReactNode }) {
@@ -30,7 +31,10 @@ export default function DocsRootLayout({ children }: { children: ReactNode }) {
                 </svg>
                 GitHub
               </Link>
-              <ThemeSwitch />
+              <div className="flex items-center gap-1">
+                <SoundToggle />
+                <ThemeSwitch />
+              </div>
             </div>
           ),
         }}

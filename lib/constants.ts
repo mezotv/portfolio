@@ -18,3 +18,8 @@ export const BIRTH_MOMENT = {
 } as const;
 
 export const AGE_DECIMALS = 11;
+
+export const RUIDO_URL = "https://ruido.ana.sh/";
+export const RUIDO_AUTHOR_URL = "https://x.com/anahoward";
+export const SOUND_STORAGE_KEY = "dominikkoch-sound";
+export const SOUND_VOLUME = 0.5;
