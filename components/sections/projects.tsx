@@ -34,9 +34,11 @@ function TechnologiesList({
 
 function ProjectLinks({
   githubUrl,
+  liveLabel = "Live Demo",
   liveUrl,
 }: {
   githubUrl?: string;
+  liveLabel?: string;
   liveUrl?: string;
 }) {
   if (!(githubUrl || liveUrl)) {
@@ -73,7 +75,7 @@ function ProjectLinks({
           target="_blank"
         >
           <svg
-            aria-label="Live demo"
+            aria-label={liveLabel}
             className="h-4 w-4"
             fill="none"
             role="img"
@@ -88,7 +90,7 @@ function ProjectLinks({
               strokeWidth={2}
             />
           </svg>
-          Live Demo
+          {liveLabel}
         </a>
       )}
     </div>
@@ -147,6 +149,7 @@ function ProjectSection({
               <TechnologiesList technologies={project.technologies} />
               <ProjectLinks
                 githubUrl={project.githubUrl}
+                liveLabel={project.liveLabel}
                 liveUrl={project.liveUrl}
               />
             </div>

@@ -34,6 +34,7 @@ export interface ProjectItem {
   description: string;
   githubUrl?: string;
   image?: string;
+  liveLabel?: string;
   liveUrl?: string;
   name: string;
   status: ProjectStatus;
@@ -91,6 +92,42 @@ export const projects: ProjectItem[] = [
       { name: "TypeScript" },
       { name: "MongoDB" },
       { name: "Docker" },
+    ],
+  },
+  {
+    category: "game",
+    description:
+      "A charades party game with secret prompts, ridiculous acting and wild guesses.",
+    image: "/images/act-as-if.webp",
+    liveLabel: "Google Play",
+    liveUrl:
+      "https://play.google.com/store/apps/details?id=dev.dominikkoch.actasif",
+    name: "Act as If",
+    status: {
+      type: "active",
+    },
+    technologies: [
+      { name: "React Native" },
+      { name: "Expo" },
+      { name: "TypeScript" },
+    ],
+  },
+  {
+    category: "game",
+    description:
+      "A party game with over 2,000 Truth or Dare questions for friends, couples and party nights.",
+    image: "/images/truth-or-dare.webp",
+    liveLabel: "Google Play",
+    liveUrl:
+      "https://play.google.com/store/apps/details?id=dev.dominikkoch.truthordare",
+    name: "Truth or Dare",
+    status: {
+      type: "active",
+    },
+    technologies: [
+      { name: "React Native" },
+      { name: "Expo" },
+      { name: "TypeScript" },
     ],
   },
 ];
