@@ -7,7 +7,7 @@ export const PERSON_ID = `${HOME_URL}#person`;
 export const PERSON_NAME = "Dominik Koch";
 
 export const PERSON_DESCRIPTION =
-  "Dominik Koch is a software engineer based in Germany and the founder of Notra, an AI search visibility tool.";
+  "Dominik Koch is a software engineer based in Germany and the founder and CEO of Notra, an AI search visibility tool.";
 
 export const personReference = {
   "@id": PERSON_ID,
@@ -25,7 +25,7 @@ export const profilePage = {
     alternateName: "mezotv",
     description: PERSON_DESCRIPTION,
     image: `${SITE_URL}/images/me.webp`,
-    jobTitle: "Founder",
+    jobTitle: "Founder & CEO",
     sameAs: [
       "https://www.wikidata.org/wiki/Q143439211",
       "https://github.com/mezotv",

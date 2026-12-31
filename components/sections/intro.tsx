@@ -71,7 +71,7 @@ export function Intro({ age, isHome }: { age: number; isHome: boolean }) {
       </div>
       <p className="text-pretty text-md">
         Software Engineer based in Germany, <PreciseAge wholeAge={age} /> years
-        old with a passion for open source, and the founder of{" "}
+        old with a passion for open source, and the founder and CEO of{" "}
         <CompanyLink href="https://www.usenotra.com/" name="Notra" />
         {"."}
       </p>

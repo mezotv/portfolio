@@ -54,7 +54,7 @@ export const experiences: ExperienceItem[] = [
     currentPosition: {
       endDate: "present",
       location: "Remote",
-      role: "Founder",
+      role: "Founder & CEO",
       startDate: new Date("2026-03-17"),
       type: "Full-time",
     },
