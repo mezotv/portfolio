@@ -27,6 +27,7 @@ export const profilePage = {
     image: `${SITE_URL}/images/me.webp`,
     jobTitle: "Founder",
     sameAs: [
+      "https://www.wikidata.org/wiki/Q143439211",
       "https://github.com/mezotv",
       "https://x.com/dominikkoch",
       "https://www.linkedin.com/in/dominikkoch",
