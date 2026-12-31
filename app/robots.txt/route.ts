@@ -5,7 +5,7 @@ export function GET() {
     `User-agent: *
 Allow: /
 Disallow: /api/
-Content-Signal: ai-train=no, search=yes, ai-input=no
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `,

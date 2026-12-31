@@ -4,6 +4,8 @@ import "./globals.css";
 import { DatabuddyAnalytics } from "@/components/databuddy";
 import { SoundEffects } from "@/components/sound-effects";
 import { ThemeProvider } from "@/components/theme-provider";
+import { SITE_URL } from "@/lib/constants";
+import { PERSON_DESCRIPTION, PERSON_NAME } from "@/utils/data/person";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -18,12 +20,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  description:
-    "Software Engineer based in Germany with a passion for open source. Currently working on Notra.",
-  title: {
-    default: "Dominik Koch",
-    template: "%s by Dominik Koch",
+  alternates: { canonical: "./" },
+  description: PERSON_DESCRIPTION,
+  metadataBase: new URL(SITE_URL),
+  openGraph: {
+    images: [
+      { alt: PERSON_NAME, height: 460, url: "/images/me.webp", width: 460 },
+    ],
+    siteName: PERSON_NAME,
+    type: "website",
+    url: "./",
   },
+  title: {
+    default: PERSON_NAME,
+    template: `%s by ${PERSON_NAME}`,
+  },
+  twitter: { card: "summary", creator: "@dominikkoch" },
 };
 
 export const viewport: Viewport = {

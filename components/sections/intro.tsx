@@ -36,7 +36,9 @@ function CompanyLink({ href, name }: { href: string; name: string }) {
   );
 }
 
-export function Intro({ age }: { age: number }) {
+export function Intro({ age, isHome }: { age: number; isHome: boolean }) {
+  const Heading = isHome ? "h1" : "h2";
+
   return (
     <section className="flex flex-col gap-4">
       <div className="flex items-center justify-between">
@@ -49,9 +51,9 @@ export function Intro({ age }: { age: number }) {
             src="/images/me.webp"
             width={48}
           />
-          <h2 className="text-balance font-medium text-2xl">
+          <Heading className="text-balance font-medium text-2xl">
             Hey, I'm Dominik Koch
-          </h2>
+          </Heading>
         </div>
         <div className="flex items-center gap-4">
           <a
@@ -69,7 +71,7 @@ export function Intro({ age }: { age: number }) {
       </div>
       <p className="text-pretty text-md">
         Software Engineer based in Germany, <PreciseAge wholeAge={age} /> years
-        old with a passion for open source. Currently building{" "}
+        old with a passion for open source, and the founder of{" "}
         <CompanyLink href="https://www.usenotra.com/" name="Notra" />
         {"."}
       </p>
@@ -77,7 +79,7 @@ export function Intro({ age }: { age: number }) {
         <a
           className="overflow-hidden text-zinc-900/60 transition-all hover:text-zinc-900 dark:text-zinc-100/60 dark:hover:text-zinc-100"
           href="https://cal.com/dominikkoch"
-          rel="noopener"
+          rel="noopener me"
           target="_blank"
         >
           <p className="sr-only">Cal.com</p>
@@ -86,7 +88,7 @@ export function Intro({ age }: { age: number }) {
         <a
           className="overflow-hidden text-zinc-900/60 transition-all hover:text-zinc-900 dark:text-zinc-100/60 dark:hover:text-zinc-100"
           href="https://github.com/mezotv"
-          rel="noopener"
+          rel="noopener me"
           target="_blank"
         >
           <p className="sr-only">GitHub</p>
@@ -94,8 +96,8 @@ export function Intro({ age }: { age: number }) {
         </a>
         <a
           className="overflow-hidden text-zinc-900/60 transition-all hover:text-zinc-900 dark:text-zinc-100/60 dark:hover:text-zinc-100"
-          href="https://twitter.com/dominikkoch"
-          rel="noopener"
+          href="https://x.com/dominikkoch"
+          rel="noopener me"
           target="_blank"
         >
           <p className="sr-only">Twitter</p>
@@ -103,8 +105,8 @@ export function Intro({ age }: { age: number }) {
         </a>
         <a
           className="overflow-hidden text-zinc-900/60 transition-all hover:text-zinc-900 dark:text-zinc-100/60 dark:hover:text-zinc-100"
-          href="https://linkedin.com/in/dominikkoch"
-          rel="noopener"
+          href="https://www.linkedin.com/in/dominikkoch"
+          rel="noopener me"
           target="_blank"
         >
           <p className="sr-only">LinkedIn</p>
@@ -113,7 +115,7 @@ export function Intro({ age }: { age: number }) {
         <a
           className="overflow-hidden text-zinc-900 opacity-60 transition-all hover:opacity-100 dark:text-zinc-100"
           href="https://brickver.com/@dominik?ref=dominik"
-          rel="noopener"
+          rel="noopener me"
           target="_blank"
         >
           <p className="sr-only">Brickver</p>

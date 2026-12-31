@@ -1,4 +1,5 @@
 import type { EventItem, EventOrganizer } from "@/types/event";
+import { PERSON_ID, PERSON_NAME } from "@/utils/data/person";
 
 interface EventJsonLdProps {
   baseUrl: string;
@@ -11,6 +12,7 @@ function formatOrganizers(organizers: EventOrganizer[] | undefined) {
   }
 
   const formatted = organizers.map((org) => ({
+    "@id": org.name === PERSON_NAME ? PERSON_ID : undefined,
     "@type": org.type,
     name: org.name,
     url: org.url,
