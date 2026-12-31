@@ -3,12 +3,15 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { postComponents } from "@/components/blog/post-components";
 import { Prose } from "@/components/prose";
+import { JsonLd } from "@/components/seo/json-ld";
+import { SITE_URL } from "@/lib/constants";
 import {
   getBlogPostBySlug,
   getBlogPostMarkdown,
   getBlogPosts,
 } from "@/lib/marble/queries";
 import { getBlogMarkdownUrl } from "@/utils/article";
+import { getBlogPosting } from "@/utils/blog-posting";
 import { getReadingTime } from "@/utils/reading-time";
 import { ArticleActions } from "./article-actions";
 
@@ -46,6 +49,7 @@ export async function generateMetadata({
       publishedTime: post.publishedAt.toISOString(),
       title: post.title,
       type: "article",
+      url: `${SITE_URL}/blog/${slug}`,
     },
     title: post.title,
     twitter: {
@@ -77,6 +81,7 @@ async function BlogPostContent({ params }: BlogPostPageProps) {
 
   return (
     <article className="flex w-full max-w-2xl flex-col gap-8">
+      <JsonLd data={getBlogPosting(post)} />
       <header className="flex flex-col gap-6">
         <p className="font-mono text-muted-foreground text-sm">
           Published{" "}

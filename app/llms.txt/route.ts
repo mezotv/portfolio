@@ -3,6 +3,7 @@ import { renderLlmsTxt } from "@dualmark/core";
 import type { Post } from "@usemarble/sdk/models";
 import { SITE_URL } from "@/lib/constants";
 import { getBlogPosts, getExternalPosts } from "@/lib/marble/queries";
+import { PERSON_DESCRIPTION, PERSON_NAME } from "@/utils/data/person";
 
 const CACHE_CONTROL = "public, max-age=3600";
 
@@ -84,9 +85,8 @@ export async function GET() {
   }
 
   const body = renderLlmsTxt({
-    brandName: "Dominik Koch",
-    description:
-      "Software Engineer based in Germany with a passion for open source.",
+    brandName: PERSON_NAME,
+    description: PERSON_DESCRIPTION,
     sections,
   });
 

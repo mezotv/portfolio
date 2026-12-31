@@ -1,6 +1,7 @@
 import type { DualmarkNextConfig } from "@dualmark/nextjs";
 import { SITE_URL } from "@/lib/constants";
 import { getBlogPosts } from "@/lib/marble/queries";
+import { PERSON_DESCRIPTION, PERSON_NAME } from "@/utils/data/person";
 
 async function getBlogEntries() {
   const posts = await getBlogPosts("markdown");
@@ -35,12 +36,11 @@ export const dualmarkConfig: DualmarkNextConfig = {
   staticPages: [
     {
       pattern: "/",
-      render: () => `# Dominik Koch
+      render: () => `# ${PERSON_NAME}
 
-Software Engineer based in Germany with a passion for open source.
+${PERSON_DESCRIPTION}
 
-Currently working full-time on [Notra](https://www.usenotra.com/).
-
+- [Notra](https://www.usenotra.com/)
 - [Blog](${SITE_URL}/blog)
 - [Projects](${SITE_URL}/projects)
 - [Experience](${SITE_URL}/experience)

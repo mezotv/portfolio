@@ -153,7 +153,7 @@ export function About() {
   return (
     <div className="flex w-full max-w-xl flex-col gap-8">
       <div className="flex flex-col gap-3">
-        <h1 className="font-bold text-2xl">About</h1>
+        <h2 className="font-bold text-2xl">About</h2>
         <p className="text-muted-foreground">
           Software Engineer focused on building SaaS products and developer
           tools. I enjoy security research, contributing to open source, and

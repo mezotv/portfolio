@@ -29,7 +29,7 @@ export function ContentHeader({ age }: { age: number }) {
 
   return (
     <div className="flex flex-col gap-8">
-      <Intro age={age} />
+      <Intro age={age} isHome={pathname === "/"} />
       <SectionTabs />
     </div>
   );
