@@ -44,7 +44,8 @@ export interface ProjectItem {
 export const projects: ProjectItem[] = [
   {
     category: "saas",
-    description: "Notra is a content engine you turns your work into content.",
+    description:
+      "Notra shows whether AI assistants like ChatGPT, Claude and Gemini recommend you, and how to improve it.",
     image: "/images/notra.svg",
     liveUrl: "https://www.usenotra.com/",
     name: "Notra",
