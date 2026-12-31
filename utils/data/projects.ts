@@ -30,6 +30,7 @@ export interface ProjectStatus {
 }
 
 export interface ProjectItem {
+  appStoreUrl?: string;
   category: "web" | "mobile" | "api" | "tool" | "game" | "other" | "saas";
   description: string;
   githubUrl?: string;
@@ -114,6 +115,8 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
+    appStoreUrl:
+      "https://apps.apple.com/us/app/truth-or-dare-party/id6788346572",
     category: "game",
     description:
       "A party game with over 2,000 Truth or Dare questions for friends, couples and party nights.",

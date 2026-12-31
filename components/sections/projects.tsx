@@ -32,16 +32,47 @@ function TechnologiesList({
   );
 }
 
+function ExternalLink({ href, label }: { href: string; label: string }) {
+  return (
+    <a
+      className="flex items-center gap-1 text-foreground text-sm hover:underline"
+      href={href}
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      <svg
+        aria-label={label}
+        className="h-4 w-4"
+        fill="none"
+        role="img"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+        />
+      </svg>
+      {label}
+    </a>
+  );
+}
+
 function ProjectLinks({
+  appStoreUrl,
   githubUrl,
   liveLabel = "Live Demo",
   liveUrl,
 }: {
+  appStoreUrl?: string;
   githubUrl?: string;
   liveLabel?: string;
   liveUrl?: string;
 }) {
-  if (!(githubUrl || liveUrl)) {
+  if (!(appStoreUrl || githubUrl || liveUrl)) {
     return null;
   }
 
@@ -67,32 +98,8 @@ function ProjectLinks({
           GitHub
         </a>
       )}
-      {liveUrl && (
-        <a
-          className="flex items-center gap-1 text-foreground text-sm hover:underline"
-          href={liveUrl}
-          rel="noopener noreferrer"
-          target="_blank"
-        >
-          <svg
-            aria-label={liveLabel}
-            className="h-4 w-4"
-            fill="none"
-            role="img"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-            />
-          </svg>
-          {liveLabel}
-        </a>
-      )}
+      {liveUrl && <ExternalLink href={liveUrl} label={liveLabel} />}
+      {appStoreUrl && <ExternalLink href={appStoreUrl} label="App Store" />}
     </div>
   );
 }
@@ -148,6 +155,7 @@ function ProjectSection({
 
               <TechnologiesList technologies={project.technologies} />
               <ProjectLinks
+                appStoreUrl={project.appStoreUrl}
                 githubUrl={project.githubUrl}
                 liveLabel={project.liveLabel}
                 liveUrl={project.liveUrl}

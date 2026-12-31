@@ -35,6 +35,7 @@ export const profilePage = {
       "https://www.crunchbase.com/person/dominik-koch",
       "https://www.igdb.com/companies/dominik-koch",
       "https://play.google.com/store/apps/developer?id=Dominik+Koch",
+      "https://apps.apple.com/us/developer/dominik-koch/id6788346574",
       "https://brickver.com/@dominik",
       "https://www.usenotra.com/blog/author/dominik",
     ],
