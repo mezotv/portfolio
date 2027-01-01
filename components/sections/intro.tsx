@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { BrickverIcon } from "@/components/icons/brickver-icon";
 import { CalIcon } from "@/components/icons/cal-icon";
+import { GermanyFlagIcon } from "@/components/icons/germany-flag-icon";
 import { GitHubIcon } from "@/components/icons/github-icon";
 import { LinkedInIcon } from "@/components/icons/linkedin-icon";
 import { TwitterIcon } from "@/components/icons/twitter-icon";
@@ -56,22 +57,18 @@ export function Intro({ age, isHome }: { age: number; isHome: boolean }) {
           </Heading>
         </div>
         <div className="flex items-center gap-4">
-          <a
-            aria-label="View source code on GitHub"
-            className="group flex h-9 w-9 cursor-pointer items-center justify-center rounded-md p-2 transition-all hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-zinc-600 dark:focus:ring-offset-black dark:hover:bg-zinc-800"
-            href="https://github.com/mezotv/portfolio"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <GitHubIcon className="h-5 w-5 text-zinc-600 transition-colors group-hover:text-zinc-900 dark:text-zinc-400 dark:group-hover:text-zinc-100" />
-          </a>
           <SoundToggle />
           <ModeToggle />
         </div>
       </div>
       <p className="text-pretty text-md">
-        Software Engineer based in Germany, <PreciseAge wholeAge={age} /> years
-        old with a passion for open source, and the founder and CEO of{" "}
+        Software Engineer based in{" "}
+        <span className="whitespace-nowrap">
+          <GermanyFlagIcon className="mr-1 inline-block h-3.5 w-5 align-[-0.125em]" />
+          Germany
+        </span>
+        , <PreciseAge wholeAge={age} /> years old with a passion for open
+        source, and the founder and CEO of{" "}
         <CompanyLink href="https://www.usenotra.com/" name="Notra" />
         {"."}
       </p>
