@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
 import { postComponents } from "@/components/blog/post-components";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -14,6 +13,8 @@ import { getBlogMarkdownUrl } from "@/utils/article";
 import { getBlogPosting } from "@/utils/blog-posting";
 import { getReadingTime } from "@/utils/reading-time";
 import { ArticleActions } from "./article-actions";
+
+export const instant = false;
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -60,7 +61,7 @@ export async function generateMetadata({
   };
 }
 
-async function BlogPostContent({ params }: BlogPostPageProps) {
+export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params;
   const post = await getBlogPostBySlug(slug);
 
@@ -104,19 +105,5 @@ async function BlogPostContent({ params }: BlogPostPageProps) {
         <Prose components={postComponents} html={post.content} />
       </div>
     </article>
-  );
-}
-
-export default function BlogPostPage({ params }: BlogPostPageProps) {
-  return (
-    <Suspense
-      fallback={
-        <div className="flex w-full max-w-2xl flex-col gap-8">
-          <p className="text-muted-foreground">Loading post...</p>
-        </div>
-      }
-    >
-      <BlogPostContent params={params} />
-    </Suspense>
   );
 }
