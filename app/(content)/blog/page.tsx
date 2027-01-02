@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { BlogPostItem } from "@/components/sections/blog-post-item";
 import { getBlogPosts, getExternalPosts } from "@/lib/marble/queries";
+import { pages } from "@/utils/data/pages";
 
 export const metadata: Metadata = {
-  description:
-    "Thoughts on web development, design systems, and modern tooling.",
-  title: "Blog",
+  description: pages.blog.description,
+  title: pages.blog.title,
 };
 
 async function BlogPostList() {
@@ -55,16 +54,10 @@ export default function BlogPage() {
       <div className="flex flex-col gap-8">
         <div className="space-y-2">
           <h1 className="font-bold text-2xl">Blog</h1>
-          <p className="text-muted-foreground">
-            Thoughts on web development, design systems, and modern tooling.
-          </p>
+          <p className="text-muted-foreground">{pages.blog.description}</p>
         </div>
 
-        <Suspense
-          fallback={<p className="text-muted-foreground">Loading posts...</p>}
-        >
-          <BlogPostList />
-        </Suspense>
+        <BlogPostList />
       </div>
     </div>
   );

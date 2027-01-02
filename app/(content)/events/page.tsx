@@ -1,24 +1,15 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { Events } from "@/components/sections/events";
 import { getEventsWithStatus } from "@/lib/events";
+import { pages } from "@/utils/data/pages";
 
 export const metadata: Metadata = {
-  description: "Events I hosted or helped out at.",
-  title: "Events",
+  description: pages.events.description,
+  title: pages.events.title,
 };
 
-async function EventsList() {
+export default async function EventsPage() {
   const events = await getEventsWithStatus();
-  return <Events events={events} />;
-}
 
-export default function EventsPage() {
-  return (
-    <Suspense
-      fallback={<p className="text-muted-foreground">Loading events...</p>}
-    >
-      <EventsList />
-    </Suspense>
-  );
+  return <Events events={events} />;
 }

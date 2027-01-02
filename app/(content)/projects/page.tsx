@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Projects } from "@/components/sections/projects";
+import { pages } from "@/utils/data/pages";
 
 export const metadata: Metadata = {
-  description: "My latest projects and open source contributions.",
-  title: "Projects",
+  description: pages.projects.description,
+  title: pages.projects.title,
 };
 
 export default function ProjectsPage() {
