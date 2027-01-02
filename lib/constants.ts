@@ -1,6 +1,10 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_BASE_URL || "https://dominikkoch.dev";
 
+export const HOME_URL = `${SITE_URL}/`;
+
+export const SITE_CREATED_AT = "2025-06-22T15:36:04+02:00";
+
 export const CHATGPT_BASE_URL = "https://chatgpt.com/";
 export const CLAUDE_BASE_URL = "https://claude.ai/new";
 
