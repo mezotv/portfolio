@@ -17,7 +17,6 @@
         "@toolwind/corner-shape": "^0.0.8-3",
         "@types/mdx": "^2.0.14",
         "@usemarble/sdk": "^1.3.0",
-        "@wandry/analytics-sdk": "^1.16.0",
         "babel-plugin-react-compiler": "^1.0.0",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
@@ -529,8 +528,6 @@
     "@ungap/structured-clone": ["@ungap/structured-clone@1.4.0", "", {}, "sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ=="],
 
     "@usemarble/sdk": ["@usemarble/sdk@1.3.0", "", { "dependencies": { "zod": "^3.25.65 || ^4.0.0" } }, "sha512-AY6iC1ayfc/V7Ao8x7NT4/KjsU43CH0RDXJlKm9+ocuf+xGQ17KE9Qd0iiOFEI2cbQPNFtRrbqnG6xThK048Og=="],
-
-    "@wandry/analytics-sdk": ["@wandry/analytics-sdk@1.16.0", "", {}, "sha512-YtXDA2SdG+kHfyvAuRr4UFoTOu2mZTuc1JMhGjJK2p7p3LZgvYIp8ySiSMX0ENnIs3C04K7Jg7N+C75gbmIB5Q=="],
 
     "@yuku-analyzer/binding-android-arm64": ["@yuku-analyzer/binding-android-arm64@0.9.5", "", { "os": "android", "cpu": "arm64" }, "sha512-Rvr0/EkPfPgc0C1wx8dz4bv6o4I4yeYI06tcHUL0f4ZdwSyIreABoLHNW51Ap0VNA7aDRVQ4izRNQh/LuykofA=="],
 
