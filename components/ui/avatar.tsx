@@ -48,6 +48,7 @@ function AvatarFallback({
         "flex size-full items-center justify-center rounded-md bg-muted text-muted-foreground text-sm group-data-[size=sm]/avatar:text-xs",
         className
       )}
+      data-ai-ignore
       data-slot="avatar-fallback"
       {...props}
     />

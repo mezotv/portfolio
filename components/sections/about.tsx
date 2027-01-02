@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Suspense } from "react";
 import { EventCard } from "@/components/sections/event-card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { getLatestEventsWithStatus } from "@/lib/events";
@@ -161,27 +160,9 @@ export function About() {
         </p>
       </div>
 
-      <Suspense
-        fallback={
-          <div className="flex flex-col gap-4">
-            <SectionHeader href="/events" linkText="View all" title="Events" />
-            <p className="text-muted-foreground text-sm">Loading events...</p>
-          </div>
-        }
-      >
-        <EventPreview />
-      </Suspense>
+      <EventPreview />
       <ProjectPreview />
-      <Suspense
-        fallback={
-          <div className="flex flex-col gap-4">
-            <SectionHeader href="/blog" linkText="Read more" title="Blog" />
-            <p className="text-muted-foreground text-sm">Loading posts...</p>
-          </div>
-        }
-      >
-        <BlogPreview />
-      </Suspense>
+      <BlogPreview />
     </div>
   );
 }

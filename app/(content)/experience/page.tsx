@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { Experience } from "@/components/sections/experience";
+import { pages } from "@/utils/data/pages";
 
 export const metadata: Metadata = {
-  description: "My professional experience and work history.",
-  title: "Experience",
+  description: pages.experience.description,
+  title: pages.experience.title,
 };
 
 export default function ExperiencePage() {
-  return (
-    <Suspense
-      fallback={<p className="text-muted-foreground">Loading experience...</p>}
-    >
-      <Experience />
-    </Suspense>
-  );
+  return <Experience />;
 }

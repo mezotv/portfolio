@@ -41,10 +41,9 @@ function ExternalLink({ href, label }: { href: string; label: string }) {
       target="_blank"
     >
       <svg
-        aria-label={label}
+        aria-hidden="true"
         className="h-4 w-4"
         fill="none"
-        role="img"
         stroke="currentColor"
         viewBox="0 0 24 24"
         xmlns="http://www.w3.org/2000/svg"
@@ -86,10 +85,9 @@ function ProjectLinks({
           target="_blank"
         >
           <svg
-            aria-label="GitHub"
+            aria-hidden="true"
             className="h-4 w-4"
             fill="currentColor"
-            role="img"
             viewBox="0 0 24 24"
             xmlns="http://www.w3.org/2000/svg"
           >

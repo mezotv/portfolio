@@ -20,7 +20,7 @@ export default async function ContentLayout({
           {children}
         </section>
 
-        <section className="mt-12">
+        <section className="mt-12" data-ai-ignore>
           <Suspense fallback={null}>
             <Sponsors />
           </Suspense>

@@ -12,7 +12,7 @@ export function ContentHeader({ age }: { age: number }) {
 
   if (pathname.startsWith("/blog/")) {
     return (
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between" data-ai-ignore>
         <Link
           className="group flex w-fit items-center gap-2 text-sm text-zinc-900/60 transition-colors hover:text-zinc-900 dark:text-zinc-100/60 dark:hover:text-zinc-100"
           data-ruido="tap"
@@ -27,9 +27,14 @@ export function ContentHeader({ age }: { age: number }) {
     );
   }
 
+  const isHome = pathname === "/";
+
   return (
-    <div className="flex flex-col gap-8">
-      <Intro age={age} isHome={pathname === "/"} />
+    <div
+      className="flex flex-col gap-8"
+      data-ai-ignore={isHome ? undefined : true}
+    >
+      <Intro age={age} isHome={isHome} />
       <SectionTabs />
     </div>
   );
