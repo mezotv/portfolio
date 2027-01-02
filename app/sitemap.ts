@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/constants";
+import { HOME_URL, SITE_URL } from "@/lib/constants";
 import { getBlogPosts } from "@/lib/marble/queries";
 import { source } from "@/lib/source";
 
@@ -10,7 +10,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     {
       changeFrequency: "weekly",
       priority: 1,
-      url: SITE_URL,
+      url: HOME_URL,
     },
     {
       changeFrequency: "monthly",

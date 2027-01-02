@@ -6,6 +6,7 @@ import { SoundEffects } from "@/components/sound-effects";
 import { ThemeProvider } from "@/components/theme-provider";
 import { SITE_URL } from "@/lib/constants";
 import { PERSON_DESCRIPTION, PERSON_NAME } from "@/utils/data/person";
+import { siteOpenGraph } from "@/utils/data/site-open-graph";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -23,14 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "./" },
   description: PERSON_DESCRIPTION,
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    images: [
-      { alt: PERSON_NAME, height: 460, url: "/images/me.webp", width: 460 },
-    ],
-    siteName: PERSON_NAME,
-    type: "website",
-    url: "./",
-  },
+  openGraph: { ...siteOpenGraph, url: "./" },
   title: {
     default: PERSON_NAME,
     template: `%s by ${PERSON_NAME}`,

@@ -7,6 +7,9 @@ const withMDX = createMDX();
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
+  env: {
+    BUILD_TIME: new Date().toISOString(),
+  },
   experimental: {
     turbopackFileSystemCacheForDev: false,
   },
@@ -20,6 +23,13 @@ const nextConfig: NextConfig = {
   },
   partialPrefetching: true,
   reactCompiler: true,
+  redirects: () => [
+    {
+      destination: "/",
+      permanent: true,
+      source: "/index",
+    },
+  ],
   turbopack: {
     root: process.cwd(),
   },
